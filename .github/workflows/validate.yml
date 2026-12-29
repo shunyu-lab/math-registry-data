@@ -1,0 +1,23 @@
+name: Validate public dataset
+
+on:
+  pull_request:
+    paths: ["results/**/*.json", "relations/**/*.json"]
+  push:
+    branches: [main]
+
+jobs:
+  schema:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate result files against JSON Schema
+        run: |
+          if compgen -G "results/**/*.json" > /dev/null; then
+            npx --yes ajv-cli validate --spec=draft2020 \
+              -s schema/result.schema.json \
+              -r "schema/!(result).schema.json" \
+              -d "results/**/*.json" --errors=text --all-errors
+          else
+            echo "No result files to validate"
+          fi
