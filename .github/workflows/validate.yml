@@ -17,7 +17,7 @@ jobs:
             npx --yes ajv-cli validate --spec=draft2020 \
               -s schema/result.schema.json \
               -r "schema/!(result).schema.json" \
-              -d "results/**/*.json" --errors=text --all-errors
+              -d "results/**/*.json" --errors=text --all-errors --strict=false
           else
             echo "No result files to validate"
           fi
