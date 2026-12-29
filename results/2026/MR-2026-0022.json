@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0022",
+    "title": "[编年] Davis–Putnam 与 DPLL",
+    "abstract": "P. C. Gilmore 1960 年的一阶证明程序在简单问题上就会失败。Davis 与 Hilary Putnam 在 1960 年给出避免完全展开范式的程序。Davis、George Logemann 与 Donald Loveland 在 1962 年把其中的分裂步骤改成回溯，得到后来 SAT 求解器的骨架，常称作 DPLL。",
+    "statement": "今天组合数学里那些“机器穷举并给出可检查证书”的证明，技术上站在这条线上，而不是站在 Logic Theorist 上。（编年资料登记，非本平台复验）",
+    "domain": "LOGIC_FOUNDATIONS",
+    "keywords": [
+      "AI 数学史",
+      "编年",
+      "证据等级 A"
+    ],
+    "ai_involvement": "AI_LED",
+    "ai_models": [],
+    "status": "PUBLISHED",
+    "is_demo": false,
+    "created_at": "2026-11-22T17:19:03.548Z",
+    "updated_at": "2026-11-22T17:19:03.593Z",
+    "authors": [
+      {
+        "name": "原始论文/公告署名作者（见来源材料）",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "registry-editor",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "registry-editor"
+      }
+    ],
+    "artifacts": []
+  },
+  "events": [
+    {
+      "id": "cmws3pv98001ps1s4co9tecz4",
+      "result_public_id": "MR-2026-0022",
+      "type": "PUBLICATION",
+      "occurred_at": "1960-01-01T00:00:00.000Z",
+      "date_precision": "YEAR",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    }
+  ],
+  "verifications": [],
+  "relations": []
+}

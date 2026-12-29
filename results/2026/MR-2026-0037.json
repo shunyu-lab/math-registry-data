@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0037",
+    "title": "[编年] Erdős 偏差猜想的 SAT 边界与完整证明",
+    "abstract": "Boris Konev 与 Alexei Lisitsa 在 2014 年用 SAT 求解器证明：偏差不超过 2 的 ±1 序列可以长到 1,160，不能长到 1,161。2015 年陶哲轩证明完整的 Erdős 偏差猜想：任何 ±1 序列的偏差都不一致有界。完整证明是人写的。",
+    "statement": "机器给出了精确的有限边界，人给出了一般定理。两者回答的是同一个问题的不同层次。（编年资料登记，非本平台复验）",
+    "domain": "COMBINATORICS",
+    "keywords": [
+      "AI 数学史",
+      "编年",
+      "证据等级 A"
+    ],
+    "ai_involvement": "AI_LED",
+    "ai_models": [],
+    "status": "PUBLISHED",
+    "is_demo": false,
+    "created_at": "2026-11-22T17:19:04.812Z",
+    "updated_at": "2026-11-22T17:19:04.864Z",
+    "authors": [
+      {
+        "name": "原始论文/公告署名作者（见来源材料）",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "registry-editor",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "registry-editor"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": "cmws3pw8y007cs1s4nb9hy4wu",
+        "kind": "ARXIV",
+        "label": "公开来源 1：arXiv:1509.05363",
+        "url": "https://arxiv.org/abs/1509.05363",
+        "commit_sha": null,
+        "lean_file_path": null,
+        "lean_declaration": null,
+        "lean_version": null,
+        "mathlib_version": null,
+        "note": null
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "cmws3pw8b007as1s4md8p0fsy",
+      "result_public_id": "MR-2026-0037",
+      "type": "FIRST_PUBLIC_DISCLOSURE",
+      "occurred_at": "2014-01-01T00:00:00.000Z",
+      "date_precision": "YEAR",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    }
+  ],
+  "verifications": [],
+  "relations": []
+}

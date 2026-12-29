@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "relations": [
+    {
+      "id": "cmws0q2ny002zs1bcphdlcagp",
+      "source_public_id": "MR-2026-0006",
+      "target_public_id": "MR-2026-0010",
+      "type": "RELATED",
+      "note": "由平台编辑部依据公开材料判定为相关/依赖。",
+      "source_url": "https://www.nature.com/",
+      "status": "ACCEPTED"
+    },
+    {
+      "id": "cmws0q2p00031s1bcl481h6g4",
+      "source_public_id": "MR-2026-0008",
+      "target_public_id": "MR-2026-0012",
+      "type": "RELATED",
+      "note": "由平台编辑部依据公开材料判定为相关/依赖。",
+      "source_url": "https://www.nature.com/",
+      "status": "ACCEPTED"
+    },
+    {
+      "id": "cmws0q2pt0033s1bcvvww8326",
+      "source_public_id": "MR-2026-0012",
+      "target_public_id": "MR-2026-0009",
+      "type": "DEPENDS_ON",
+      "note": "由平台编辑部依据公开材料判定为相关/依赖。",
+      "source_url": "https://www.nature.com/",
+      "status": "ACCEPTED"
+    }
+  ]
+}

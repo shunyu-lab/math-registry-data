@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0035",
+    "title": "[编年] 奇阶定理在 Coq 中完成",
+    "abstract": "Gonthier 与合作者宣布：Feit–Thompson 奇阶定理已经在 Coq 中验证。原定理发表于 1963 年，长达 255 页，断言奇数阶有限群都是可解群。形式化约 15 万行，含约 4,000 个定义和 13,000 条引理，并带起有限群论、线性代数和表示论的库。项目从 2006 年算起约六年。会议论文见于 ITP 2013。",
+    "statement": "形式化第一次吃下二十世纪群论中一份真正的长证明，而不只是单个著名陈述。（编年资料登记，非本平台复验）",
+    "domain": "LOGIC_FOUNDATIONS",
+    "keywords": [
+      "AI 数学史",
+      "编年",
+      "证据等级 A"
+    ],
+    "ai_involvement": "AI_ASSISTED",
+    "ai_models": [],
+    "status": "PUBLISHED",
+    "is_demo": false,
+    "created_at": "2026-11-22T17:19:04.677Z",
+    "updated_at": "2026-11-22T17:19:04.709Z",
+    "authors": [
+      {
+        "name": "原始论文/公告署名作者（见来源材料）",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "registry-editor",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "registry-editor"
+      }
+    ],
+    "artifacts": []
+  },
+  "events": [
+    {
+      "id": "cmws3pw4l006ks1s46ccm6nn6",
+      "result_public_id": "MR-2026-0035",
+      "type": "FORMALIZATION",
+      "occurred_at": "2012-09-20T00:00:00.000Z",
+      "date_precision": "EXACT_DAY",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    }
+  ],
+  "verifications": [],
+  "relations": []
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0029",
+    "title": "[编年] 构造演算与 Coq",
+    "abstract": "Thierry Coquand 与 Gérard Huet 在 1980 年代中期提出构造演算。1989 年前后，这个理论成为证明助手 Coq 的基础。Coq 中的证明项同时是程序，提取机制可以把证明过的函数变成可执行代码。",
+    "statement": "后来四色定理和奇阶定理的形式化都在 Coq 中完成。依赖类型论也由此进入工作数学家的视野。（编年资料登记，非本平台复验）",
+    "domain": "LOGIC_FOUNDATIONS",
+    "keywords": [
+      "AI 数学史",
+      "编年",
+      "证据等级 A"
+    ],
+    "ai_involvement": "AI_ASSISTED",
+    "ai_models": [],
+    "status": "PUBLISHED",
+    "is_demo": false,
+    "created_at": "2026-11-22T17:19:04.158Z",
+    "updated_at": "2026-11-22T17:19:04.192Z",
+    "authors": [
+      {
+        "name": "原始论文/公告署名作者（见来源材料）",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "registry-editor",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "registry-editor"
+      }
+    ],
+    "artifacts": []
+  },
+  "events": [
+    {
+      "id": "cmws3pvq6004as1s4pwt0fm1f",
+      "result_public_id": "MR-2026-0029",
+      "type": "FORMALIZATION",
+      "occurred_at": "1985-01-01T00:00:00.000Z",
+      "date_precision": "YEAR",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    }
+  ],
+  "verifications": [],
+  "relations": []
+}

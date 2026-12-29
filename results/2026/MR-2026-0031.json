@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0031",
+    "title": "[编年] HOL 与 Otter",
+    "abstract": "Mike Gordon 基于 LCF 传统发布 HOL88，高阶逻辑证明助手。John Harrison 后来的 HOL Light 是这条线上更小、更适合形式化分析的实现。同一时期，William McCune 在阿贡国家实验室写出 Otter（约 1988），一个高效的一阶归结证明器。等式推理的后继 EQP 在 1996 年证明了 Robbins 猜想。",
+    "statement": "交互式高阶逻辑与全自动一阶搜索在这一端分成两个成熟工具族。（编年资料登记，非本平台复验）",
+    "domain": "NUMBER_THEORY",
+    "keywords": [
+      "AI 数学史",
+      "编年",
+      "证据等级 A"
+    ],
+    "ai_involvement": "AI_ASSISTED",
+    "ai_models": [],
+    "status": "PUBLISHED",
+    "is_demo": false,
+    "created_at": "2026-11-22T17:19:04.305Z",
+    "updated_at": "2026-11-22T17:19:04.338Z",
+    "authors": [
+      {
+        "name": "原始论文/公告署名作者（见来源材料）",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "registry-editor",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "registry-editor"
+      }
+    ],
+    "artifacts": []
+  },
+  "events": [
+    {
+      "id": "cmws3pvu80050s1s4bcw33830",
+      "result_public_id": "MR-2026-0031",
+      "type": "FIRST_PUBLIC_DISCLOSURE",
+      "occurred_at": "1988-01-01T00:00:00.000Z",
+      "date_precision": "YEAR",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    }
+  ],
+  "verifications": [],
+  "relations": []
+}

@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0001",
+    "title": "[DEMO] 一加一等于二：登记与验证流程演示",
+    "abstract": "这是一条用于演示的示例记录，说明一条成果如何携带独立 ID、形式化材料、验证记录与时间轴事件。所有内容均为合成数据，不代表真实研究工作。",
+    "statement": "theorem demo_one_add_one : (1 : Nat) + 1 = 2 — 示例陈述，仅用于展示形式化字段的组织方式。",
+    "domain": "LOGIC_FOUNDATIONS",
+    "keywords": [
+      "DEMO",
+      "形式化",
+      "Lean"
+    ],
+    "ai_involvement": "HUMAN_LED",
+    "ai_models": [],
+    "status": "PUBLISHED",
+    "is_demo": true,
+    "created_at": "2026-11-22T13:44:35.017Z",
+    "updated_at": "2026-11-22T13:44:35.017Z",
+    "authors": [
+      {
+        "name": "DEMO 作者 A",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "DEMO 作者 B",
+        "role": "AUTHOR",
+        "position": 1,
+        "login": null
+      },
+      {
+        "name": "demo-researcher",
+        "role": "SUBMITTER",
+        "position": 2,
+        "login": "demo-researcher"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": "cmwrw21u1000es1w0hqr812oj",
+        "kind": "ARXIV",
+        "label": "示例预印本",
+        "url": "https://arxiv.org/abs/0000.00001",
+        "commit_sha": null,
+        "lean_file_path": null,
+        "lean_declaration": null,
+        "lean_version": null,
+        "mathlib_version": null,
+        "note": null
+      },
+      {
+        "id": "cmwrw21u1000cs1w0zm5vos89",
+        "kind": "COMMIT",
+        "label": "占位 Commit",
+        "url": "https://github.com/example/demo-lean/commit/0000000000000000000000000000000000000001",
+        "commit_sha": "0000000000000000000000000000000000000001",
+        "lean_file_path": null,
+        "lean_declaration": null,
+        "lean_version": null,
+        "mathlib_version": null,
+        "note": null
+      },
+      {
+        "id": "cmwrw21u1000ds1w0658wsfjt",
+        "kind": "LEAN_SOURCE",
+        "label": "Demo/Basic.lean",
+        "url": "https://github.com/example/demo-lean/blob/0000000000000000000000000000000000000001/Demo/Basic.lean",
+        "commit_sha": "0000000000000000000000000000000000000001",
+        "lean_file_path": "Demo/Basic.lean",
+        "lean_declaration": "demo_one_add_one",
+        "lean_version": "v4.11.0",
+        "mathlib_version": "v4.11.0",
+        "note": null
+      },
+      {
+        "id": "cmwrw21u1000bs1w0tpx7w4gm",
+        "kind": "REPOSITORY",
+        "label": "示例仓库",
+        "url": "https://github.com/example/demo-lean",
+        "commit_sha": null,
+        "lean_file_path": null,
+        "lean_declaration": null,
+        "lean_version": null,
+        "mathlib_version": null,
+        "note": null
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "cmwrw21u1000hs1w0kgmaypqi",
+      "result_public_id": "MR-2026-0001",
+      "type": "DISCOVERY",
+      "occurred_at": "2024-01-01T00:00:00.000Z",
+      "date_precision": "YEAR",
+      "date_note": null,
+      "source_url": null,
+      "description": "示例：最初发现（只知道年份）。",
+      "verification_id": null
+    },
+    {
+      "id": "cmwrw21u1000is1w0ndh9zvlu",
+      "result_public_id": "MR-2026-0001",
+      "type": "FIRST_PUBLIC_DISCLOSURE",
+      "occurred_at": "2025-02-01T00:00:00.000Z",
+      "date_precision": "MONTH",
+      "date_note": null,
+      "source_url": null,
+      "description": "示例：首次公开。",
+      "verification_id": null
+    },
+    {
+      "id": "cmwrw21u1000js1w0umh0wdvv",
+      "result_public_id": "MR-2026-0001",
+      "type": "FORMALIZATION",
+      "occurred_at": "2025-03-10T00:00:00.000Z",
+      "date_precision": "EXACT_DAY",
+      "date_note": null,
+      "source_url": null,
+      "description": "示例：形式化完成。",
+      "verification_id": null
+    },
+    {
+      "id": "cmwrw21u1000ks1w01yunhyyo",
+      "result_public_id": "MR-2026-0001",
+      "type": "VERIFICATION",
+      "occurred_at": "2025-04-02T00:00:00.000Z",
+      "date_precision": "EXACT_DAY",
+      "date_note": null,
+      "source_url": null,
+      "description": "示例：CI Worker 记录 Lean 检查（DEMO，无真实构建）。",
+      "verification_id": null
+    }
+  ],
+  "verifications": [
+    {
+      "id": "cmwrw21u1000fs1w0ndst0wx9",
+      "result_public_id": "MR-2026-0001",
+      "status": "LEAN_CHECKED",
+      "source": "CI_WORKER",
+      "commit_sha": "0000000000000000000000000000000000000001",
+      "lean_file_path": "Demo/Basic.lean",
+      "lean_declaration": "demo_one_add_one",
+      "lean_version": "v4.11.0",
+      "mathlib_version": "v4.11.0",
+      "build_result": {
+        "exitCode": 0,
+        "durationMs": 41,
+        "toolchain": "DEMO"
+      },
+      "axiom_audit": null,
+      "environment": {
+        "toolchain": "DEMO (no real build executed)",
+        "lean": "leanprover/lean4:v4.11.0",
+        "mathlib": "v4.11.0",
+        "runner": "seed-script"
+      },
+      "log_url": null,
+      "report_url": null,
+      "note": "DEMO 数据：本记录仅用于演示平台结构与界面，不是真实数学成果，也未经过任何真实形式化验证。",
+      "verified_at": "2025-04-02T00:00:00.000Z",
+      "revoked_at": null,
+      "revoke_reason": null,
+      "supersedes_id": null,
+      "is_demo": true
+    }
+  ],
+  "relations": []
+}

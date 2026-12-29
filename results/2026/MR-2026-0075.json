@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0075",
+    "title": "[编年] 一次放出数百篇数学文稿",
+    "abstract": "OpenAI 在 2026 年 10 月集中发布了数百篇 AI 生成的数学文稿。*New Scientist* 在纳维–斯托克斯的后续报道里使用的数字是 722 篇，并写道其中只有一部分附有 Lean，这些 Lean 文本也没有经过人工逐份检查。数日内即出现撤回和“形式化陈述弱于自然语言主张”的批评。",
+    "statement": "2026 年秋天的数学进展不能按发布篇数计数。能留下的是那些被独立重写、或能在公开的 Lean 版本上复现的个别结果。单位距离猜想的短文属于前者。（编年资料登记，非本平台复验）",
+    "domain": "ANALYSIS",
+    "keywords": [
+      "AI 数学史",
+      "编年",
+      "证据等级 D"
+    ],
+    "ai_involvement": "AI_LED",
+    "ai_models": [],
+    "status": "PUBLISHED",
+    "is_demo": false,
+    "created_at": "2026-11-22T17:19:08.868Z",
+    "updated_at": "2026-11-22T17:19:08.901Z",
+    "authors": [
+      {
+        "name": "原始论文/公告署名作者（见来源材料）",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "registry-editor",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "registry-editor"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": "cmws3rtar0005s1b8x8s77b0r",
+        "kind": "OTHER",
+        "label": "mathopen 文稿目录（公告所述目录）",
+        "url": "https://mathopen.com/",
+        "commit_sha": null,
+        "lean_file_path": null,
+        "lean_declaration": null,
+        "lean_version": null,
+        "mathlib_version": null,
+        "note": "目录自述尚未被独立审计"
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "cmws3pzd000n0s1s4597prcxl",
+      "result_public_id": "MR-2026-0075",
+      "type": "FIRST_PUBLIC_DISCLOSURE",
+      "occurred_at": "2026-10-01T00:00:00.000Z",
+      "date_precision": "MONTH",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    }
+  ],
+  "verifications": [],
+  "relations": []
+}

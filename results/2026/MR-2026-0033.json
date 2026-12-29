@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0033",
+    "title": "[编年] Hales 宣布开普勒猜想",
+    "abstract": "Thomas Hales 与 Samuel Ferguson 在 1998 年宣布开普勒猜想：三维空间里等球最密堆积密度就是面心立方格给出的密度。论证含数百页数学和大量计算机不等式。《数学年刊》的审稿人花了数年，最后表示对计算部分没有把握完全核完。",
+    "statement": "结果被数学界大体接受，同时把“审稿人读不了代码”变成一个必须处理的问题。Hales 因此启动 Flyspeck。（编年资料登记，非本平台复验）",
+    "domain": "NUMBER_THEORY",
+    "keywords": [
+      "AI 数学史",
+      "编年",
+      "证据等级 B"
+    ],
+    "ai_involvement": "AI_ASSISTED",
+    "ai_models": [],
+    "status": "PUBLISHED",
+    "is_demo": false,
+    "created_at": "2026-11-22T17:19:04.499Z",
+    "updated_at": "2026-11-22T17:19:04.532Z",
+    "authors": [
+      {
+        "name": "原始论文/公告署名作者（见来源材料）",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "registry-editor",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "registry-editor"
+      }
+    ],
+    "artifacts": []
+  },
+  "events": [
+    {
+      "id": "cmws3pvzm005ss1s4b725frr9",
+      "result_public_id": "MR-2026-0033",
+      "type": "PUBLICATION",
+      "occurred_at": "1998-01-01T00:00:00.000Z",
+      "date_precision": "YEAR",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    }
+  ],
+  "verifications": [],
+  "relations": []
+}

@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://math-registry.local/schema/artifact.schema.json",
+  "title": "Math Registry artifact",
+  "type": "object",
+  "required": ["id", "kind"],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "kind": { "type": "string" },
+    "label": { "type": ["string", "null"] },
+    "url": { "type": ["string", "null"], "format": "uri" },
+    "commit_sha": { "type": ["string", "null"] },
+    "lean_file_path": { "type": ["string", "null"] },
+    "lean_declaration": { "type": ["string", "null"] },
+    "lean_version": { "type": ["string", "null"] },
+    "mathlib_version": { "type": ["string", "null"] },
+    "note": { "type": ["string", "null"] }
+  }
+}

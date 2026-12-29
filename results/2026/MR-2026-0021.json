@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0021",
+    "title": "[编年] 王浩在 IBM 704 上证明《数学原理》",
+    "abstract": "王浩在 1959 年夏天为 IBM 704 写了三个程序。《Toward Mechanical Mathematics》报告：命题演算的判定程序在大约 3 分钟的实际证明时间内处理了 200 多条《数学原理》命题逻辑定理。Newell–Shaw–Simon 的那 52 条不到 5 分钟；若不计读入和打印，则不到半分钟。1959 年 11 月 10 日的校样附记又写道，改进后的程序用大约 4 分钟证明了谓词演算章节中的 158 条定理。论文 1960 年发表。",
+    "statement": "同一批定理上，基于证明论的算法明显快于启发式搜索。王浩把这件事称作一种新的应用逻辑：像数值分析处理计算那样处理证明。（编年资料登记，非本平台复验）",
+    "domain": "OTHER",
+    "keywords": [
+      "AI 数学史",
+      "编年",
+      "证据等级 A"
+    ],
+    "ai_involvement": "AI_LED",
+    "ai_models": [],
+    "status": "PUBLISHED",
+    "is_demo": false,
+    "created_at": "2026-11-22T17:19:03.481Z",
+    "updated_at": "2026-11-22T17:19:03.512Z",
+    "authors": [
+      {
+        "name": "原始论文/公告署名作者（见来源材料）",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "registry-editor",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "registry-editor"
+      }
+    ],
+    "artifacts": []
+  },
+  "events": [
+    {
+      "id": "cmws3pv7d001cs1s4dhuo7vju",
+      "result_public_id": "MR-2026-0021",
+      "type": "FIRST_PUBLIC_DISCLOSURE",
+      "occurred_at": "1959-01-01T00:00:00.000Z",
+      "date_precision": "YEAR",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    }
+  ],
+  "verifications": [],
+  "relations": []
+}

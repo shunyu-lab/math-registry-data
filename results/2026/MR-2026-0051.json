@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0051",
+    "title": "[编年] LeanDojo",
+    "abstract": "Kaiyu Yang 等发布 LeanDojo（NeurIPS 2023, arXiv:2306.15626）：可复现的 Lean 交互环境、证明数据和 ReProver 模型。",
+    "statement": "把 Lean 定理证明从各实验室的内部基础设施，变成可以复现实验的开源环境。（编年资料登记，非本平台复验）",
+    "domain": "LOGIC_FOUNDATIONS",
+    "keywords": [
+      "AI 数学史",
+      "编年",
+      "证据等级 B"
+    ],
+    "ai_involvement": "AI_LED",
+    "ai_models": [
+      "LeanDojo"
+    ],
+    "status": "PUBLISHED",
+    "is_demo": false,
+    "created_at": "2026-11-22T17:19:06.189Z",
+    "updated_at": "2026-11-22T17:19:06.282Z",
+    "authors": [
+      {
+        "name": "原始论文/公告署名作者（见来源材料）",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "registry-editor",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "registry-editor"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": "cmws3pxbh00d2s1s40a0vjv0q",
+        "kind": "ARXIV",
+        "label": "公开来源 1：arXiv:2306.15626",
+        "url": "https://arxiv.org/abs/2306.15626",
+        "commit_sha": null,
+        "lean_file_path": null,
+        "lean_declaration": null,
+        "lean_version": null,
+        "mathlib_version": null,
+        "note": null
+      },
+      {
+        "id": "cmws3pxc900d4s1s40muftswv",
+        "kind": "OTHER",
+        "label": "公开来源 2：lean-dojo/LeanDojo",
+        "url": "https://github.com/lean-dojo/LeanDojo",
+        "commit_sha": null,
+        "lean_file_path": null,
+        "lean_declaration": null,
+        "lean_version": null,
+        "mathlib_version": null,
+        "note": null
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "cmws3pxal00d0s1s4xr7u3ckc",
+      "result_public_id": "MR-2026-0051",
+      "type": "FIRST_PUBLIC_DISCLOSURE",
+      "occurred_at": "2023-06-01T00:00:00.000Z",
+      "date_precision": "MONTH",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    }
+  ],
+  "verifications": [],
+  "relations": []
+}

@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0074",
+    "title": "[编年] 纳维–斯托克斯",
+    "abstract": "OpenAI 宣布一个内部系统解决了纳维–斯托克斯存在性与光滑性这一千禧年问题，主张光滑初值可以在有限时间产生奇点，并同时发布自然语言写稿和 Lean 形式化。宣布对应的是 Clay 问题表述中的陈述 C 与 D。数学界没有把它确认为获奖证明。\n\n2026 年 10 月的预印本 *Navier–Stokes lost in translation*（arXiv:2610.08144）检查了这份形式化。作者的结论是：Lean 编译通过，不能保证它是自然语言论证的忠实翻译。他们举出的具体分歧包括引理 8.6 中的一个界：自然语言写稿要求某个量低于 \\(m+4\\)，Lean 文本中的对应量低于 \\(m+5\\)。*New Scientist* 报道 OpenAI 已知晓这种不一致，并表示这并不自动使两份文本都失效，发现错误后会修改。",
+    "statement": "OpenAI 宣布一个内部系统解决了纳维–斯托克斯存在性与光滑性这一千禧年问题，主张光滑初值可以在有限时间产生奇点，并同时发布自然语言写稿和 Lean 形式化。宣布对应的是 Clay 问题表述中的陈述 C 与 D。数学界没有把它确认为获奖证明。（编年资料登记，非本平台复验）",
+    "domain": "ANALYSIS",
+    "keywords": [
+      "AI 数学史",
+      "编年",
+      "证据等级 D"
+    ],
+    "ai_involvement": "AI_LED",
+    "ai_models": [],
+    "status": "PUBLISHED",
+    "is_demo": false,
+    "created_at": "2026-11-22T17:19:08.732Z",
+    "updated_at": "2026-11-22T17:19:08.824Z",
+    "authors": [
+      {
+        "name": "原始论文/公告署名作者（见来源材料）",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "registry-editor",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "registry-editor"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": "cmws3pzax00mns1s47z3hs1q0",
+        "kind": "ARXIV",
+        "label": "公开来源 2：arXiv:2610.08144",
+        "url": "https://arxiv.org/abs/2610.08144",
+        "commit_sha": null,
+        "lean_file_path": null,
+        "lean_declaration": null,
+        "lean_version": null,
+        "mathlib_version": null,
+        "note": "原文标注为存在争议或未完成独立复核"
+      },
+      {
+        "id": "cmws3pza200mls1s4w14cnwqi",
+        "kind": "OTHER",
+        "label": "公开来源 1：OpenAI 公告",
+        "url": "https://openai.com/index/navier-stokes-solution/",
+        "commit_sha": null,
+        "lean_file_path": null,
+        "lean_declaration": null,
+        "lean_version": null,
+        "mathlib_version": null,
+        "note": "原文标注为存在争议或未完成独立复核"
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "cmws3pz9900mjs1s47dqa2wmh",
+      "result_public_id": "MR-2026-0074",
+      "type": "FIRST_PUBLIC_DISCLOSURE",
+      "occurred_at": "2026-09-01T00:00:00.000Z",
+      "date_precision": "MONTH",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    }
+  ],
+  "verifications": [],
+  "relations": []
+}

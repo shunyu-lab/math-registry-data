@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0046",
+    "title": "[编年] 自形式化成为可见的研究题",
+    "abstract": "Yuhuai Wu 等 *Autoformalization with Large Language Models*（arXiv:2205.12615）显示，语言模型可以把自然语言数学陈述译成 Isabelle 等形式语言，尽管错误率仍然高。",
+    "statement": "后面所有“先用自然语言想，再译成 Lean”的系统都依赖这一步。2026 年的争议也集中在这一步：编译通过，不等于翻译忠实。（编年资料登记，非本平台复验）",
+    "domain": "LOGIC_FOUNDATIONS",
+    "keywords": [
+      "AI 数学史",
+      "编年",
+      "证据等级 B"
+    ],
+    "ai_involvement": "AI_LED",
+    "ai_models": [],
+    "status": "PUBLISHED",
+    "is_demo": false,
+    "created_at": "2026-11-22T17:19:05.670Z",
+    "updated_at": "2026-11-22T17:19:05.733Z",
+    "authors": [
+      {
+        "name": "原始论文/公告署名作者（见来源材料）",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "registry-editor",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "registry-editor"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": "cmws3pwwy00azs1s4hyjorekt",
+        "kind": "ARXIV",
+        "label": "公开来源 1：arXiv:2205.12615",
+        "url": "https://arxiv.org/abs/2205.12615",
+        "commit_sha": null,
+        "lean_file_path": null,
+        "lean_declaration": null,
+        "lean_version": null,
+        "mathlib_version": null,
+        "note": null
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "cmws3pww600axs1s4beehv7nq",
+      "result_public_id": "MR-2026-0046",
+      "type": "FORMALIZATION",
+      "occurred_at": "2022-05-01T00:00:00.000Z",
+      "date_precision": "MONTH",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    }
+  ],
+  "verifications": [],
+  "relations": []
+}

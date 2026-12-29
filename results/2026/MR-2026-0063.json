@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0063",
+    "title": "[编年] Seed-Prover",
+    "abstract": "字节跳动的 Seed-Prover（arXiv:2507.23726）在 Lean 中做整份证明的生成与改写，并配有几何引擎 Seed-Geometry。论文报告：IMO 2025 在赛后设置下完全证明 6 题中的 5 题，其中一题的证明在截止时间之后完成，赛内设置是 4/6；miniF2F-test 99.6%；PutnamBench 331/657。题目陈述由人译成 Lean，证明中的引理可以由系统自己形式化。",
+    "statement": "形式化路线在 2025 年夏天也碰到了 IMO 的 5/6，但是在手写的形式陈述之上，而且计算预算远大于学生的 4.5 小时。它和 Gemini 的自然语言金牌是两件不同的事。（编年资料登记，非本平台复验）",
+    "domain": "GEOMETRY_TOPOLOGY",
+    "keywords": [
+      "AI 数学史",
+      "编年",
+      "证据等级 B"
+    ],
+    "ai_involvement": "AI_LED",
+    "ai_models": [
+      "Seed-Prover"
+    ],
+    "status": "PUBLISHED",
+    "is_demo": false,
+    "created_at": "2026-11-22T17:19:07.581Z",
+    "updated_at": "2026-11-22T17:19:07.658Z",
+    "authors": [
+      {
+        "name": "原始论文/公告署名作者（见来源材料）",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "registry-editor",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "registry-editor"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": "cmws3pye500i4s1s43uwz6sdd",
+        "kind": "ARXIV",
+        "label": "公开来源 1：arXiv:2507.23726",
+        "url": "https://arxiv.org/abs/2507.23726",
+        "commit_sha": null,
+        "lean_file_path": null,
+        "lean_declaration": null,
+        "lean_version": null,
+        "mathlib_version": null,
+        "note": null
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "cmws3pyd900i2s1s4xzknj7zl",
+      "result_public_id": "MR-2026-0063",
+      "type": "FIRST_PUBLIC_DISCLOSURE",
+      "occurred_at": "2025-07-01T00:00:00.000Z",
+      "date_precision": "MONTH",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    }
+  ],
+  "verifications": [],
+  "relations": []
+}

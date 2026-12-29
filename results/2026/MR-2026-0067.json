@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0067",
+    "title": "[编年] 8 维球体填充的形式化收尾",
+    "abstract": "Maryna Viazovska 在 2016 年解决了 8 维球体填充。Sidharth Hariharan 与 Viazovska 在 2024 年 3 月启动 Lean 形式化。arXiv:2604.23468 报告：2026 年 2 月达到无 `sorry` 的里程碑，最后阶段由 Math, Inc. 的自形式化模型 Gauss 完成。Gauss 在已有蓝图和大约 2 万行人写代码上工作了五天，开发一度增至约 8 万行，再压缩到约 6 万行。\n\n作者同时写明三件限制。形式化跟随的是项目蓝图，蓝图与 Viazovska 原文有差别，其中不等式使用了 Lee 的证明。Gauss 代码体积很大，与预定证明路径的逐段对应仍在核查。项目最初的目标包括理解证明和建造可复用的库；Gauss 优先完成了无 `sorry` 的主定理，库的整理留在后面的公共合作里。",
+    "statement": "一份菲尔兹奖级的当代证明，在人写的蓝图之上由模型补完了 Lean 文本。完成的是蓝图中的定理，并且可维护性被作者自己列为未完成的部分。（编年资料登记，非本平台复验）",
+    "domain": "GEOMETRY_TOPOLOGY",
+    "keywords": [
+      "AI 数学史",
+      "编年",
+      "证据等级 B"
+    ],
+    "ai_involvement": "AI_ASSISTED",
+    "ai_models": [],
+    "status": "PUBLISHED",
+    "is_demo": false,
+    "created_at": "2026-11-22T17:19:07.989Z",
+    "updated_at": "2026-11-22T17:19:08.059Z",
+    "authors": [
+      {
+        "name": "原始论文/公告署名作者（见来源材料）",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "registry-editor",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "registry-editor"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": "cmws3pypg00jss1s4zicqt8zf",
+        "kind": "ARXIV",
+        "label": "公开来源 1：arXiv:2604.23468",
+        "url": "https://arxiv.org/abs/2604.23468",
+        "commit_sha": null,
+        "lean_file_path": null,
+        "lean_declaration": null,
+        "lean_version": null,
+        "mathlib_version": null,
+        "note": null
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "cmws3pyom00jqs1s4pjv534m3",
+      "result_public_id": "MR-2026-0067",
+      "type": "FORMALIZATION",
+      "occurred_at": "2026-02-01T00:00:00.000Z",
+      "date_precision": "MONTH",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    }
+  ],
+  "verifications": [],
+  "relations": []
+}

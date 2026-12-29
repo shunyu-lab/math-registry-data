@@ -1,0 +1,101 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0009",
+    "title": "[外部] AlphaProof 与 AlphaGeometry 2：IMO 2024 达到银牌水平",
+    "abstract": "2024 年 7 月由 DeepMind 公布，AlphaProof 的论文随后于 2025 年 11 月发表在 Nature。AlphaProof 是基于强化学习的形式化证明系统：它把自然语言命题自动形式化（训练时用到约 8000 万条自动形式化命题），在 Lean 中搜索证明，因此推理过程可被内核检查，而不是靠自然语言互证。与改进版 AlphaGeometry 2 组合后，在 IMO 2024 中解出 6 题中的 4 题、得 28/42 分（金牌线 29 分），相当于银牌水平；AlphaGeometry 2 在收到第 4 题的形式化版本后 19 秒内给出解答。",
+    "statement": "AlphaProof 与 AlphaGeometry 2 在 IMO 2024 中解出 6 题中的 4 题、合计 28 分（满分 42，金牌线 29 分），达到银牌水平；AlphaProof 的证明在 Lean 中可被内核检查。（公告与论文报告，非本平台复验）",
+    "domain": "LOGIC_FOUNDATIONS",
+    "keywords": [
+      "Lean",
+      "形式化证明",
+      "强化学习",
+      "IMO"
+    ],
+    "ai_involvement": "AI_LED",
+    "ai_models": [
+      "AlphaProof",
+      "AlphaGeometry 2"
+    ],
+    "status": "PUBLISHED",
+    "is_demo": false,
+    "created_at": "2026-11-22T15:55:13.889Z",
+    "updated_at": "2026-11-22T15:55:13.999Z",
+    "authors": [
+      {
+        "name": "Google DeepMind AlphaProof 与 AlphaGeometry 团队",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "registry-editor",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "registry-editor"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": "cmws0q2di001ts1bciydzshar",
+        "kind": "OTHER",
+        "label": "IMO 2024 结果公告",
+        "url": "https://deepmind.google/discover/blog/ai-solves-imo-problems-at-silver-medal-level/",
+        "commit_sha": null,
+        "lean_file_path": null,
+        "lean_declaration": null,
+        "lean_version": null,
+        "mathlib_version": null,
+        "note": null
+      },
+      {
+        "id": "cmws0q2ch001os1bc0futhzl0",
+        "kind": "PAPER",
+        "label": "论文链接",
+        "url": "https://www.natureasia.com/en/info/press-releases/detail/9147",
+        "commit_sha": null,
+        "lean_file_path": null,
+        "lean_declaration": null,
+        "lean_version": null,
+        "mathlib_version": null,
+        "note": null
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "cmws0q2ch001qs1bcc0giiatp",
+      "result_public_id": "MR-2026-0009",
+      "type": "FIRST_PUBLIC_DISCLOSURE",
+      "occurred_at": "2024-07-25T00:00:00.000Z",
+      "date_precision": "EXACT_DAY",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    },
+    {
+      "id": "cmws0q2ci001rs1bc95yqh08j",
+      "result_public_id": "MR-2026-0009",
+      "type": "PUBLICATION",
+      "occurred_at": "2025-11-13T00:00:00.000Z",
+      "date_precision": "EXACT_DAY",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    }
+  ],
+  "verifications": [],
+  "relations": [
+    {
+      "id": "cmws0q2pt0033s1bcvvww8326",
+      "source_public_id": "MR-2026-0012",
+      "target_public_id": "MR-2026-0009",
+      "type": "DEPENDS_ON",
+      "note": "由平台编辑部依据公开材料判定为相关/依赖。",
+      "source_url": "https://www.nature.com/",
+      "status": "ACCEPTED"
+    }
+  ]
+}

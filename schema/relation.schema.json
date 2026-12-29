@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://math-registry.local/schema/relation.schema.json",
+  "title": "Math Registry result relation",
+  "type": "object",
+  "required": ["id", "source_public_id", "target_public_id", "type", "status"],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "source_public_id": { "type": "string", "pattern": "^MR-[0-9]{4}-[0-9]{4,}$" },
+    "target_public_id": { "type": "string", "pattern": "^MR-[0-9]{4}-[0-9]{4,}$" },
+    "type": {
+      "type": "string",
+      "enum": ["GENERALIZATION", "COROLLARY", "SPECIAL_CASE", "DEPENDS_ON", "EQUIVALENT", "CONTRADICTS", "RELATED"]
+    },
+    "note": { "type": ["string", "null"] },
+    "source_url": { "type": ["string", "null"], "format": "uri" },
+    "status": { "type": "string", "enum": ["PENDING", "ACCEPTED", "REJECTED"] }
+  }
+}

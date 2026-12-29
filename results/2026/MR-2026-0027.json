@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0027",
+    "title": "[编年] 四色定理的计算机协助证明",
+    "abstract": "Kenneth Appel 与 Wolfgang Haken 在 1976 年宣布四色定理：任意平面地图四种颜色就够。证明包含一次人手无法重做的大规模情形分析，程序跑在 IBM 370 上。论文于 1977 年发表在 *Illinois Journal of Mathematics*。",
+    "statement": "第一个被广泛承认、又无法手算复核的著名定理证明。争议集中在程序会不会写错，这直接推动了后来的形式化。（编年资料登记，非本平台复验）",
+    "domain": "OTHER",
+    "keywords": [
+      "AI 数学史",
+      "编年",
+      "证据等级 B"
+    ],
+    "ai_involvement": "AI_ASSISTED",
+    "ai_models": [],
+    "status": "PUBLISHED",
+    "is_demo": false,
+    "created_at": "2026-11-22T17:19:03.997Z",
+    "updated_at": "2026-11-22T17:19:04.030Z",
+    "authors": [
+      {
+        "name": "原始论文/公告署名作者（见来源材料）",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "registry-editor",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "registry-editor"
+      }
+    ],
+    "artifacts": []
+  },
+  "events": [
+    {
+      "id": "cmws3pvlp003ks1s484lnmqtc",
+      "result_public_id": "MR-2026-0027",
+      "type": "FIRST_PUBLIC_DISCLOSURE",
+      "occurred_at": "1976-01-01T00:00:00.000Z",
+      "date_precision": "YEAR",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    }
+  ],
+  "verifications": [],
+  "relations": []
+}

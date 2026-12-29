@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0020",
+    "title": "[编年] Gelernter 的几何机器",
+    "abstract": "Herbert Gelernter 在 1959 年联合国教科文组织信息处理会议上发表几何定理证明机器。它沿用 Logic Theorist 的反向链接，并加上两条新东西：用对称缩短证明，用坐标图告诉搜索哪些线段和角“看起来相等”。",
+    "statement": "第一次把图表这种数学家的非正式信息接进证明搜索。平面几何后来成为 AlphaGeometry 的试验场，这条线索从这里开始。（编年资料登记，非本平台复验）",
+    "domain": "GEOMETRY_TOPOLOGY",
+    "keywords": [
+      "AI 数学史",
+      "编年",
+      "证据等级 B"
+    ],
+    "ai_involvement": "AI_LED",
+    "ai_models": [],
+    "status": "PUBLISHED",
+    "is_demo": false,
+    "created_at": "2026-11-22T17:19:03.415Z",
+    "updated_at": "2026-11-22T17:19:03.444Z",
+    "authors": [
+      {
+        "name": "原始论文/公告署名作者（见来源材料）",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "registry-editor",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "registry-editor"
+      }
+    ],
+    "artifacts": []
+  },
+  "events": [
+    {
+      "id": "cmws3pv5k000zs1s4xom9aeti",
+      "result_public_id": "MR-2026-0020",
+      "type": "FIRST_PUBLIC_DISCLOSURE",
+      "occurred_at": "1959-01-01T00:00:00.000Z",
+      "date_precision": "YEAR",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    }
+  ],
+  "verifications": [],
+  "relations": []
+}

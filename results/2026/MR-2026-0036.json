@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0036",
+    "title": "[编年] Flyspeck 完成",
+    "abstract": "Hales 团队在 2014 年 8 月宣布开普勒猜想的形式化证明完成。主体在 HOL Light 中，驯顺图的枚举在 Isabelle 中。非线性不等式由算法边算边产证明，再交内核检查，仅这一部分就用了大约 5,000 处理器小时。期刊版 *A formal proof of the Kepler conjecture* 于 2017 年发表在 *Forum of Mathematics, Pi*。",
+    "statement": "一份曾经让审稿人停住的计算机证明，被重写成从整数和实数构造开始都可以检查的文本。（编年资料登记，非本平台复验）",
+    "domain": "NUMBER_THEORY",
+    "keywords": [
+      "AI 数学史",
+      "编年",
+      "证据等级 A"
+    ],
+    "ai_involvement": "AI_ASSISTED",
+    "ai_models": [],
+    "status": "PUBLISHED",
+    "is_demo": false,
+    "created_at": "2026-11-22T17:19:04.744Z",
+    "updated_at": "2026-11-22T17:19:04.769Z",
+    "authors": [
+      {
+        "name": "原始论文/公告署名作者（见来源材料）",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "registry-editor",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "registry-editor"
+      }
+    ],
+    "artifacts": []
+  },
+  "events": [
+    {
+      "id": "cmws3pw6g006xs1s48ytgy36g",
+      "result_public_id": "MR-2026-0036",
+      "type": "FORMALIZATION",
+      "occurred_at": "2014-08-01T00:00:00.000Z",
+      "date_precision": "MONTH",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    }
+  ],
+  "verifications": [],
+  "relations": []
+}

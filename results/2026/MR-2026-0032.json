@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0032",
+    "title": "[编年] EQP 证明 Robbins 猜想",
+    "abstract": "Herbert Robbins 在 1930 年代猜想：Huntington 给布尔代数的一条公理可以换成一条更短的等式。McCune 的 EQP 在 1996 年 10 月找到证明，搜索大约用了 8 天。Gina Kolata 随即在《纽约时报》报道。完整论文是 McCune, *Solution of the Robbins Problem*, Journal of Automated Reasoning, 1997。",
+    "statement": "这是第一个由程序独自找到、并被数学界接受的、搁置了几十年的猜想证明。题目仍在逻辑与泛代数内部，但它证明“自动搜索”可以结束一个开放问题。（编年资料登记，非本平台复验）",
+    "domain": "NUMBER_THEORY",
+    "keywords": [
+      "AI 数学史",
+      "编年",
+      "证据等级 A"
+    ],
+    "ai_involvement": "AI_LED",
+    "ai_models": [
+      "EQP"
+    ],
+    "status": "PUBLISHED",
+    "is_demo": false,
+    "created_at": "2026-11-22T17:19:04.383Z",
+    "updated_at": "2026-11-22T17:19:04.453Z",
+    "authors": [
+      {
+        "name": "原始论文/公告署名作者（见来源材料）",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "registry-editor",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "registry-editor"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": "cmws3pvxb005fs1s4vq7tiplb",
+        "kind": "OTHER",
+        "label": "公开来源 1：McCune 的 Robbins 页面所引 JAR 1997 论文",
+        "url": "https://www.cs.unm.edu/~mccune/papers/robbins/",
+        "commit_sha": null,
+        "lean_file_path": null,
+        "lean_declaration": null,
+        "lean_version": null,
+        "mathlib_version": null,
+        "note": null
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "cmws3pvwg005ds1s4epfx3f4b",
+      "result_public_id": "MR-2026-0032",
+      "type": "PUBLICATION",
+      "occurred_at": "1996-10-01T00:00:00.000Z",
+      "date_precision": "MONTH",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    }
+  ],
+  "verifications": [],
+  "relations": []
+}

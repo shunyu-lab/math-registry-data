@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0062",
+    "title": "[编年] OpenAI 报告 IMO 2025 金牌水平",
+    "abstract": "OpenAI 在竞赛结束不久后报告：一个通用推理模型在官方自然语言题目上达到金牌水平，评测时不使用证明助手，也不上网。证明文本随后公开。这次评测不是 IMO 协调员做的。",
+    "statement": "OpenAI 在竞赛结束不久后报告：一个通用推理模型在官方自然语言题目上达到金牌水平，评测时不使用证明助手，也不上网。证明文本随后公开。这次评测不是 IMO 协调员做的。（编年资料登记，非本平台复验）",
+    "domain": "LOGIC_FOUNDATIONS",
+    "keywords": [
+      "AI 数学史",
+      "编年",
+      "证据等级 C"
+    ],
+    "ai_involvement": "AI_LED",
+    "ai_models": [],
+    "status": "PUBLISHED",
+    "is_demo": false,
+    "created_at": "2026-11-22T17:19:07.502Z",
+    "updated_at": "2026-11-22T17:19:07.541Z",
+    "authors": [
+      {
+        "name": "原始论文/公告署名作者（见来源材料）",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "registry-editor",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "registry-editor"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": "cmws3rt9l0001s1b8st7upuu6",
+        "kind": "CODE_REPOSITORY",
+        "label": "社区镜像的 OpenAI IMO 2025 解答文本",
+        "url": "https://github.com/awesomericky/imo-2025-openai-gold",
+        "commit_sha": null,
+        "lean_file_path": null,
+        "lean_declaration": null,
+        "lean_version": null,
+        "mathlib_version": null,
+        "note": "交叉验证汇总收录的公开镜像；非 IMO 协调员官方评分"
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "cmws3pyb200hps1s4a01up6d5",
+      "result_public_id": "MR-2026-0062",
+      "type": "FIRST_PUBLIC_DISCLOSURE",
+      "occurred_at": "2025-07-19T00:00:00.000Z",
+      "date_precision": "EXACT_DAY",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    }
+  ],
+  "verifications": [],
+  "relations": []
+}

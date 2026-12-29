@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0073",
+    "title": "[编年] IMO 满分公告",
+    "abstract": "2026 年 7 月有公司宣布在 IMO 2026 上得到 42/42。本文看到的报道把评分归于公司自己。IMO 官方新闻没有对应的评分确认。2025 年那次由主席点名的评分，并没有自动延伸到 2026 年的公司公告。",
+    "statement": "2026 年 7 月有公司宣布在 IMO 2026 上得到 42/42。本文看到的报道把评分归于公司自己。IMO 官方新闻没有对应的评分确认。2025 年那次由主席点名的评分，并没有自动延伸到 2026 年的公司公告。（编年资料登记，非本平台复验）",
+    "domain": "OTHER",
+    "keywords": [
+      "AI 数学史",
+      "编年",
+      "证据等级 D"
+    ],
+    "ai_involvement": "AI_LED",
+    "ai_models": [],
+    "status": "PUBLISHED",
+    "is_demo": false,
+    "created_at": "2026-11-22T17:19:08.635Z",
+    "updated_at": "2026-11-22T17:19:08.677Z",
+    "authors": [
+      {
+        "name": "原始论文/公告署名作者（见来源材料）",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "registry-editor",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "registry-editor"
+      }
+    ],
+    "artifacts": []
+  },
+  "events": [
+    {
+      "id": "cmws3pz6k00m6s1s4m6pp4vr3",
+      "result_public_id": "MR-2026-0073",
+      "type": "FIRST_PUBLIC_DISCLOSURE",
+      "occurred_at": "2026-07-01T00:00:00.000Z",
+      "date_precision": "MONTH",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    }
+  ],
+  "verifications": [],
+  "relations": []
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://math-registry.local/schema/event.schema.json",
+  "title": "Math Registry timeline event",
+  "type": "object",
+  "required": ["id", "result_public_id", "type", "occurred_at", "date_precision"],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "result_public_id": { "type": "string", "pattern": "^MR-[0-9]{4}-[0-9]{4,}$" },
+    "type": {
+      "type": "string",
+      "enum": ["DISCOVERY", "FIRST_PUBLIC_DISCLOSURE", "PUBLICATION", "FORMALIZATION", "VERIFICATION", "REVISION"]
+    },
+    "occurred_at": { "type": ["string", "null"], "format": "date-time" },
+    "date_precision": { "type": "string", "enum": ["EXACT_DAY", "MONTH", "YEAR", "ESTIMATED", "UNKNOWN"] },
+    "date_note": { "type": ["string", "null"] },
+    "source_url": { "type": ["string", "null"], "format": "uri" },
+    "description": { "type": ["string", "null"] },
+    "verification_id": { "type": ["string", "null"] }
+  }
+}

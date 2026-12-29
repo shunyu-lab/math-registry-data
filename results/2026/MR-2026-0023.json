@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0023",
+    "title": "[编年] Robinson 的归结原理",
+    "abstract": "J. A. Robinson 在 *A Machine-Oriented Logic Based on the Resolution Principle*（JACM, 1965）中给出一条统一的推理规则。合一算法取代了事先指定 Herbrand 域中哪些项该参与证明。同一时期还有超归结、单元优先和支撑集等搜索策略。",
+    "statement": "此后三十年的自动定理证明器，包括后来证明 Robbins 猜想的等式系统，都以归结及其变体为语言。（编年资料登记，非本平台复验）",
+    "domain": "LOGIC_FOUNDATIONS",
+    "keywords": [
+      "AI 数学史",
+      "编年",
+      "证据等级 A"
+    ],
+    "ai_involvement": "AI_LED",
+    "ai_models": [],
+    "status": "PUBLISHED",
+    "is_demo": false,
+    "created_at": "2026-11-22T17:19:03.631Z",
+    "updated_at": "2026-11-22T17:19:03.665Z",
+    "authors": [
+      {
+        "name": "原始论文/公告署名作者（见来源材料）",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "registry-editor",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "registry-editor"
+      }
+    ],
+    "artifacts": []
+  },
+  "events": [
+    {
+      "id": "cmws3pvbj0022s1s4qt67p0hw",
+      "result_public_id": "MR-2026-0023",
+      "type": "PUBLICATION",
+      "occurred_at": "1965-01-01T00:00:00.000Z",
+      "date_precision": "YEAR",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    }
+  ],
+  "verifications": [],
+  "relations": []
+}

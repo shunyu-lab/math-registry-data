@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0071",
+    "title": "[编年] 雅可比猜想的三维候选反例",
+    "abstract": "2026 年 7 月 20 日，Levent Alpöge 公开了一个从 \\(\\mathbb{C}^3\\) 到 \\(\\mathbb{C}^3\\) 的多项式映射，作为雅可比猜想的显式反例，并称计算可核验其雅可比行列式为非零常数、且映射不是满射意义下的可逆。公开的第一现场是社交媒体上的公式。",
+    "statement": "2026 年 7 月 20 日，Levent Alpöge 公开了一个从 \\(\\mathbb{C}^3\\) 到 \\(\\mathbb{C}^3\\) 的多项式映射，作为雅可比猜想的显式反例，并称计算可核验其雅可比行列式为非零常数、且映射不是满射意义下的可逆。公开的第一现场是社交媒体上的公式。（编年资料登记，非本平台复验）",
+    "domain": "ANALYSIS",
+    "keywords": [
+      "AI 数学史",
+      "编年",
+      "证据等级 C"
+    ],
+    "ai_involvement": "AI_LED",
+    "ai_models": [],
+    "status": "PUBLISHED",
+    "is_demo": false,
+    "created_at": "2026-11-22T17:19:08.438Z",
+    "updated_at": "2026-11-22T17:19:08.473Z",
+    "authors": [
+      {
+        "name": "原始论文/公告署名作者（见来源材料）",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "registry-editor",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "registry-editor"
+      }
+    ],
+    "artifacts": []
+  },
+  "events": [
+    {
+      "id": "cmws3pz1200les1s4p58kzs5c",
+      "result_public_id": "MR-2026-0071",
+      "type": "FIRST_PUBLIC_DISCLOSURE",
+      "occurred_at": "2026-07-01T00:00:00.000Z",
+      "date_precision": "MONTH",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    }
+  ],
+  "verifications": [],
+  "relations": []
+}

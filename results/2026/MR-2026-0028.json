@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0028",
+    "title": "[编年] 吴文俊的几何机械化",
+    "abstract": "吴文俊在 1977 年发表初等几何定理证明的机械化方法，英文阐述见于 1978 年的 *Scientia Sinica*。吴方法把一类几何命题化成多项式方程组，用伪除和特征列判定结论是否为假设的推论。",
+    "statement": "中国数学家给出的、真正能批量证明几何定理的决策算法。它与 Gelernter 的启发式几何机器不同：在其适用范围内，它是判定程序。（编年资料登记，非本平台复验）",
+    "domain": "GEOMETRY_TOPOLOGY",
+    "keywords": [
+      "AI 数学史",
+      "编年",
+      "证据等级 A"
+    ],
+    "ai_involvement": "AI_LED",
+    "ai_models": [],
+    "status": "PUBLISHED",
+    "is_demo": false,
+    "created_at": "2026-11-22T17:19:04.073Z",
+    "updated_at": "2026-11-22T17:19:04.110Z",
+    "authors": [
+      {
+        "name": "原始论文/公告署名作者（见来源材料）",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "registry-editor",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "registry-editor"
+      }
+    ],
+    "artifacts": []
+  },
+  "events": [
+    {
+      "id": "cmws3pvnt003xs1s456ut7kui",
+      "result_public_id": "MR-2026-0028",
+      "type": "PUBLICATION",
+      "occurred_at": "1977-01-01T00:00:00.000Z",
+      "date_precision": "YEAR",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    }
+  ],
+  "verifications": [],
+  "relations": []
+}

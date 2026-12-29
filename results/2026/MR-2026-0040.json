@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0040",
+    "title": "[编年] 神经定理证明的第一批环境",
+    "abstract": "Daniel Whalen 的 Holophrasm（2016, arXiv:1608.02644）在 Metamath 上用神经网络指导证明搜索。2019 年出现两个影响后面十年的环境：Yang 与 Deng 的 CoqGym / ASTactic（ICML 2019, arXiv:1905.09381），以及 DeepMind 的 HOList（arXiv:1904.03241），后者面向 HOL Light。",
+    "statement": "证明助手第一次变成可重复的机器学习环境。此时模型证明的仍是库里已有风格的短目标，还不是新数学。（编年资料登记，非本平台复验）",
+    "domain": "LOGIC_FOUNDATIONS",
+    "keywords": [
+      "AI 数学史",
+      "编年",
+      "证据等级 B"
+    ],
+    "ai_involvement": "AI_LED",
+    "ai_models": [],
+    "status": "PUBLISHED",
+    "is_demo": false,
+    "created_at": "2026-11-22T17:19:05.082Z",
+    "updated_at": "2026-11-22T17:19:05.112Z",
+    "authors": [
+      {
+        "name": "原始论文/公告署名作者（见来源材料）",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "registry-editor",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "registry-editor"
+      }
+    ],
+    "artifacts": []
+  },
+  "events": [
+    {
+      "id": "cmws3pwfu008hs1s4rlux49xq",
+      "result_public_id": "MR-2026-0040",
+      "type": "FIRST_PUBLIC_DISCLOSURE",
+      "occurred_at": "2016-01-01T00:00:00.000Z",
+      "date_precision": "YEAR",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    }
+  ],
+  "verifications": [],
+  "relations": []
+}

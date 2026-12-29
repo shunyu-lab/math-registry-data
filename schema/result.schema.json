@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://math-registry.local/schema/result.schema.json",
+  "title": "Math Registry public result file",
+  "type": "object",
+  "required": ["schema_version", "result", "events", "verifications", "relations"],
+  "properties": {
+    "schema_version": { "type": "integer", "minimum": 1 },
+    "result": {
+      "type": "object",
+      "required": ["public_id", "title", "abstract", "statement", "domain", "ai_involvement", "authors", "artifacts"],
+      "properties": {
+        "public_id": { "type": "string", "pattern": "^MR-[0-9]{4}-[0-9]{4,}$" },
+        "title": { "type": "string", "minLength": 6, "maxLength": 200 },
+        "abstract": { "type": "string", "minLength": 20 },
+        "statement": { "type": "string", "minLength": 10 },
+        "domain": { "type": "string" },
+        "keywords": { "type": "array", "items": { "type": "string" } },
+        "ai_involvement": { "type": "string" },
+        "ai_models": { "type": "array", "items": { "type": "string" } },
+        "status": { "type": "string" },
+        "is_demo": { "type": "boolean" },
+        "created_at": { "type": "string" },
+        "updated_at": { "type": "string" },
+        "authors": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "required": ["name", "role", "position"],
+            "properties": {
+              "name": { "type": "string", "minLength": 1 },
+              "role": { "type": "string" },
+              "position": { "type": "integer" },
+              "login": { "type": ["string", "null"] }
+            }
+          }
+        },
+        "artifacts": { "type": "array", "items": { "$ref": "artifact.schema.json" } }
+      }
+    },
+    "events": { "type": "array", "items": { "$ref": "event.schema.json" } },
+    "verifications": { "type": "array", "items": { "$ref": "verification.schema.json" } },
+    "relations": { "type": "array", "items": { "$ref": "relation.schema.json" } }
+  }
+}

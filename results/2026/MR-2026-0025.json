@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0025",
+    "title": "[编年] LCF 与 ML",
+    "abstract": "Robin Milner 的 Stanford LCF 在 1970 年代初出现。Edinburgh LCF（1979）把“策略”（tactic）确定为交互式证明的工作方式，并为此发明了函数式语言 ML。用户写策略，内核只接受类型正确的定理对象。",
+    "statement": "今天 Lean、Coq、Isabelle、HOL 里的 tactic，都是这个设计的后裔。可信计算基被刻意做小。（编年资料登记，非本平台复验）",
+    "domain": "LOGIC_FOUNDATIONS",
+    "keywords": [
+      "AI 数学史",
+      "编年",
+      "证据等级 A"
+    ],
+    "ai_involvement": "AI_ASSISTED",
+    "ai_models": [],
+    "status": "PUBLISHED",
+    "is_demo": false,
+    "created_at": "2026-11-22T17:19:03.810Z",
+    "updated_at": "2026-11-22T17:19:03.842Z",
+    "authors": [
+      {
+        "name": "原始论文/公告署名作者（见来源材料）",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "registry-editor",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "registry-editor"
+      }
+    ],
+    "artifacts": []
+  },
+  "events": [
+    {
+      "id": "cmws3pvgi002ss1s4sv10ir76",
+      "result_public_id": "MR-2026-0025",
+      "type": "FIRST_PUBLIC_DISCLOSURE",
+      "occurred_at": "1972-01-01T00:00:00.000Z",
+      "date_precision": "YEAR",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    }
+  ],
+  "verifications": [],
+  "relations": []
+}

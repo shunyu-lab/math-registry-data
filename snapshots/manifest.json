@@ -1,0 +1,9 @@
+{
+  "dataset_version": 72,
+  "schema_version": 1,
+  "latest_commit": null,
+  "last_updated": "2026-11-22T17:21:06.725Z",
+  "snapshot_version": 72,
+  "min_available_version": 0,
+  "note": "由 Math Registry 发布流程更新；请以 /api/sync/manifest 为准。"
+}

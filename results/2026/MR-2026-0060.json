@@ -1,0 +1,79 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0060",
+    "title": "[编年] DeepSeek-Prover-V2",
+    "abstract": "DeepSeek-Prover-V2（arXiv:2504.21801）先用 DeepSeek-V3 把定理拆成子目标并写成 Lean，再用较小模型搜索子证明，最后把成功的分解用作强化学习的冷启动。671B 的 CoT 模式在 miniF2F-test 上 Pass@8192 达到 88.9%，并解决 PutnamBench 中 658 题里的 47 题。仓库公开了模型、miniF2F 证明和 ProverBench（325 道，含 15 道 AIME 2024/2025 的形式化）。",
+    "statement": "到 2025 年春天，开放的 Lean 证明器已经能吃下大部分 miniF2F，同时在 Putnam 上仍然只解决个位数百分比。这个落差比单一榜单更能说明能力边界。（编年资料登记，非本平台复验）",
+    "domain": "LOGIC_FOUNDATIONS",
+    "keywords": [
+      "AI 数学史",
+      "编年",
+      "证据等级 B"
+    ],
+    "ai_involvement": "AI_LED",
+    "ai_models": [
+      "DeepSeek-Prover-V2",
+      "DeepSeek-Prover"
+    ],
+    "status": "PUBLISHED",
+    "is_demo": false,
+    "created_at": "2026-11-22T17:19:07.253Z",
+    "updated_at": "2026-11-22T17:19:07.357Z",
+    "authors": [
+      {
+        "name": "原始论文/公告署名作者（见来源材料）",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "registry-editor",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "registry-editor"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": "cmws3py5500gvs1s4b16nduz4",
+        "kind": "ARXIV",
+        "label": "公开来源 1：arXiv:2504.21801",
+        "url": "https://arxiv.org/abs/2504.21801",
+        "commit_sha": null,
+        "lean_file_path": null,
+        "lean_declaration": null,
+        "lean_version": null,
+        "mathlib_version": null,
+        "note": null
+      },
+      {
+        "id": "cmws3py6100gxs1s4h2iycjo9",
+        "kind": "OTHER",
+        "label": "公开来源 2：deepseek-ai/DeepSeek-Prover-V2",
+        "url": "https://github.com/deepseek-ai/DeepSeek-Prover-V2",
+        "commit_sha": null,
+        "lean_file_path": null,
+        "lean_declaration": null,
+        "lean_version": null,
+        "mathlib_version": null,
+        "note": null
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "cmws3py4500gts1s4m3hw0si6",
+      "result_public_id": "MR-2026-0060",
+      "type": "FIRST_PUBLIC_DISCLOSURE",
+      "occurred_at": "2025-04-30T00:00:00.000Z",
+      "date_precision": "EXACT_DAY",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    }
+  ],
+  "verifications": [],
+  "relations": []
+}

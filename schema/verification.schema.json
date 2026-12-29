@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://math-registry.local/schema/verification.schema.json",
+  "title": "Math Registry verification record",
+  "type": "object",
+  "required": ["id", "result_public_id", "status", "source"],
+  "properties": {
+    "id": { "type": "string", "minLength": 1 },
+    "result_public_id": { "type": "string", "pattern": "^MR-[0-9]{4}-[0-9]{4,}$" },
+    "status": { "type": "string" },
+    "source": { "type": "string", "enum": ["CI_WORKER", "HUMAN_REVIEW", "SUBMITTER_CLAIM"] },
+    "commit_sha": { "type": ["string", "null"] },
+    "lean_file_path": { "type": ["string", "null"] },
+    "lean_declaration": { "type": ["string", "null"] },
+    "lean_version": { "type": ["string", "null"] },
+    "mathlib_version": { "type": ["string", "null"] },
+    "log_url": { "type": ["string", "null"], "format": "uri" },
+    "report_url": { "type": ["string", "null"], "format": "uri" },
+    "verified_at": { "type": ["string", "null"], "format": "date-time" },
+    "revoked_at": { "type": ["string", "null"], "format": "date-time" },
+    "revoke_reason": { "type": ["string", "null"] },
+    "supersedes_id": { "type": ["string", "null"] },
+    "is_demo": { "type": "boolean" }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0066",
+    "title": "[编年] Ramsey 数的九个下界",
+    "abstract": "Ansh Nagda、Prabhakar Raghavan 与 Abhradeep Thakurta 用 AlphaEvolve 生成搜索程序，改进九个经典 Ramsey 下界。论文给出的新下界包括：\\(R(3,13)\\) 从 60 到 61，\\(R(3,18)\\) 从 99 到 100，\\(R(4,13)\\) 从 138 到 139，\\(R(4,14)\\) 从 147 到 148，\\(R(4,15)\\) 从 158 到 159，\\(R(4,16)\\) 从 170 到 174，\\(R(4,18)\\) 从 205 到 209，\\(R(4,19)\\) 从 213 到 219，\\(R(4,20)\\) 从 234 到 237。下界的含义是：存在一张足够大的图，既没有那么大的团，也没有那么大的独立集。",
+    "statement": "AlphaEvolve 从“找一个算法”变成“为每一对参数找一个搜索算法”。增量大多是 1 到 6，对 Ramsey 数来说这仍是新的具体图。（编年资料登记，非本平台复验）",
+    "domain": "COMBINATORICS",
+    "keywords": [
+      "AI 数学史",
+      "编年",
+      "证据等级 B"
+    ],
+    "ai_involvement": "AI_LED",
+    "ai_models": [],
+    "status": "PUBLISHED",
+    "is_demo": false,
+    "created_at": "2026-11-22T17:19:07.897Z",
+    "updated_at": "2026-11-22T17:19:07.952Z",
+    "authors": [
+      {
+        "name": "原始论文/公告署名作者（见来源材料）",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "registry-editor",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "registry-editor"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": "cmws3pymm00jds1s406hjlir4",
+        "kind": "ARXIV",
+        "label": "公开来源 1：arXiv:2603.09172",
+        "url": "https://arxiv.org/abs/2603.09172",
+        "commit_sha": null,
+        "lean_file_path": null,
+        "lean_declaration": null,
+        "lean_version": null,
+        "mathlib_version": null,
+        "note": null
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "cmws3pym100jbs1s4ge4npc6g",
+      "result_public_id": "MR-2026-0066",
+      "type": "FIRST_PUBLIC_DISCLOSURE",
+      "occurred_at": "2026-03-10T00:00:00.000Z",
+      "date_precision": "EXACT_DAY",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    }
+  ],
+  "verifications": [],
+  "relations": []
+}

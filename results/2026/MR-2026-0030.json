@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0030",
+    "title": "[编年] Isabelle",
+    "abstract": "Lawrence Paulson 于 1986 年启动 Isabelle。它是一个通用证明框架，最常用的实例是 Isabelle/HOL。后面的 Flyspeck 把一部分组合枚举放在 Isabelle 中检查。",
+    "statement": "Lawrence Paulson 于 1986 年启动 Isabelle。它是一个通用证明框架，最常用的实例是 Isabelle/HOL。后面的 Flyspeck 把一部分组合枚举放在 Isabelle 中检查。（编年资料登记，非本平台复验）",
+    "domain": "COMBINATORICS",
+    "keywords": [
+      "AI 数学史",
+      "编年",
+      "证据等级 A"
+    ],
+    "ai_involvement": "AI_ASSISTED",
+    "ai_models": [],
+    "status": "PUBLISHED",
+    "is_demo": false,
+    "created_at": "2026-11-22T17:19:04.234Z",
+    "updated_at": "2026-11-22T17:19:04.267Z",
+    "authors": [
+      {
+        "name": "原始论文/公告署名作者（见来源材料）",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "registry-editor",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "registry-editor"
+      }
+    ],
+    "artifacts": []
+  },
+  "events": [
+    {
+      "id": "cmws3pvsa004ns1s4gct2lxfe",
+      "result_public_id": "MR-2026-0030",
+      "type": "FIRST_PUBLIC_DISCLOSURE",
+      "occurred_at": "1986-01-01T00:00:00.000Z",
+      "date_precision": "YEAR",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    }
+  ],
+  "verifications": [],
+  "relations": []
+}

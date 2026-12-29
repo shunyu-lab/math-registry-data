@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0002",
+    "title": "[DEMO] 有限集合幂集基数登记示例",
+    "abstract": "示例记录：演示公理审计字段（#print axioms）与 AI 参与声明的展示。数值与结论均为演示用素材，未经独立复验。",
+    "statement": "example (s : Finset α) : s.powerset.card = 2 ^ s.card — 示例陈述，仅用于展示字段结构。",
+    "domain": "COMBINATORICS",
+    "keywords": [
+      "DEMO",
+      "有限集合",
+      "公理审计"
+    ],
+    "ai_involvement": "AI_ASSISTED",
+    "ai_models": [
+      "DEMO-Model-7B"
+    ],
+    "status": "PUBLISHED",
+    "is_demo": true,
+    "created_at": "2026-11-22T13:44:35.036Z",
+    "updated_at": "2026-11-22T13:44:35.036Z",
+    "authors": [
+      {
+        "name": "DEMO 组合组",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "DEMO 形式化助手（AI）",
+        "role": "CONTRIBUTOR",
+        "position": 1,
+        "login": null
+      },
+      {
+        "name": "demo-ai-lab",
+        "role": "SUBMITTER",
+        "position": 2,
+        "login": "demo-ai-lab"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": "cmwrw21uk000us1w094m2gxdx",
+        "kind": "LEAN_SOURCE",
+        "label": "Demo/Powerset.lean",
+        "url": "https://github.com/example/demo-combinatorics/blob/0000000000000000000000000000000000000001/Demo/Powerset.lean",
+        "commit_sha": "0000000000000000000000000000000000000001",
+        "lean_file_path": "Demo/Powerset.lean",
+        "lean_declaration": "demo_powerset_card",
+        "lean_version": "v4.11.0",
+        "mathlib_version": "v4.11.0",
+        "note": null
+      },
+      {
+        "id": "cmwrw21uk000ts1w00xv4jc4r",
+        "kind": "REPOSITORY",
+        "label": "示例仓库",
+        "url": "https://github.com/example/demo-combinatorics",
+        "commit_sha": null,
+        "lean_file_path": null,
+        "lean_declaration": null,
+        "lean_version": null,
+        "mathlib_version": null,
+        "note": null
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "cmwrw21uk000xs1w0rzu1o9mv",
+      "result_public_id": "MR-2026-0002",
+      "type": "DISCOVERY",
+      "occurred_at": "2022-06-01T00:00:00.000Z",
+      "date_precision": "ESTIMATED",
+      "date_note": null,
+      "source_url": null,
+      "description": "示例：估计的发现时间（约 2022-06）。",
+      "verification_id": null
+    },
+    {
+      "id": "cmwrw21uk000ys1w0jntwbf4w",
+      "result_public_id": "MR-2026-0002",
+      "type": "PUBLICATION",
+      "occurred_at": "2023-01-01T00:00:00.000Z",
+      "date_precision": "YEAR",
+      "date_note": null,
+      "source_url": null,
+      "description": "示例：论文发表（只知道年份）。",
+      "verification_id": null
+    },
+    {
+      "id": "cmwrw21uk000zs1w06kbw9r7q",
+      "result_public_id": "MR-2026-0002",
+      "type": "VERIFICATION",
+      "occurred_at": "2023-08-15T00:00:00.000Z",
+      "date_precision": "EXACT_DAY",
+      "date_note": null,
+      "source_url": null,
+      "description": "示例：公理审计记录（DEMO）。",
+      "verification_id": null
+    }
+  ],
+  "verifications": [
+    {
+      "id": "cmwrw21uk000vs1w0wjwl0hgc",
+      "result_public_id": "MR-2026-0002",
+      "status": "AXIOM_AUDITED",
+      "source": "CI_WORKER",
+      "commit_sha": "0000000000000000000000000000000000000001",
+      "lean_file_path": "Demo/Powerset.lean",
+      "lean_declaration": "demo_powerset_card",
+      "lean_version": "v4.11.0",
+      "mathlib_version": "v4.11.0",
+      "build_result": null,
+      "axiom_audit": {
+        "checkedAxioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "allowedAxioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "unexpectedAxioms": [],
+        "raw": "#print axioms demo_powerset_card\n  depends on axioms: [propext, Classical.choice, Quot.sound] (DEMO)"
+      },
+      "environment": {
+        "toolchain": "DEMO (no real build executed)",
+        "lean": "leanprover/lean4:v4.11.0",
+        "mathlib": "v4.11.0",
+        "runner": "seed-script"
+      },
+      "log_url": null,
+      "report_url": null,
+      "note": "DEMO 数据：本记录仅用于演示平台结构与界面，不是真实数学成果，也未经过任何真实形式化验证。",
+      "verified_at": "2023-08-15T00:00:00.000Z",
+      "revoked_at": null,
+      "revoke_reason": null,
+      "supersedes_id": null,
+      "is_demo": true
+    }
+  ],
+  "relations": []
+}

@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0044",
+    "title": "[编年] 机器学习引导数学家的直觉",
+    "abstract": "Alex Davies、András Juhász、Marc Lackenby、Geordie Williamson 与 DeepMind 合作者在 *Nature* 发表 *Advancing mathematics by guiding human intuition with AI*。机器学习用来猜测不变量之间的关系，数学家再把猜测变成证明。两个落点是：纽结的代数不变量与双曲几何之间的新联系，以及对称群组合不变性猜想的一个候选算法。",
+    "statement": "模型在这里不提交证明。它缩小数学家要看的结构。这是“AI 推动数学”里人仍写最后一步的范式。（编年资料登记，非本平台复验）",
+    "domain": "GEOMETRY_TOPOLOGY",
+    "keywords": [
+      "AI 数学史",
+      "编年",
+      "证据等级 A"
+    ],
+    "ai_involvement": "AI_LED",
+    "ai_models": [],
+    "status": "PUBLISHED",
+    "is_demo": false,
+    "created_at": "2026-11-22T17:19:05.460Z",
+    "updated_at": "2026-11-22T17:19:05.526Z",
+    "authors": [
+      {
+        "name": "原始论文/公告署名作者（见来源材料）",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "registry-editor",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "registry-editor"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": "cmws3pwr200a5s1s47bdulehg",
+        "kind": "PAPER",
+        "label": "公开来源 1：Nature, 2021",
+        "url": "https://www.nature.com/articles/s41586-021-04086-x",
+        "commit_sha": null,
+        "lean_file_path": null,
+        "lean_declaration": null,
+        "lean_version": null,
+        "mathlib_version": null,
+        "note": null
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "cmws3pwqc00a3s1s4yvzpt1cw",
+      "result_public_id": "MR-2026-0044",
+      "type": "PUBLICATION",
+      "occurred_at": "2021-12-01T00:00:00.000Z",
+      "date_precision": "MONTH",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    }
+  ],
+  "verifications": [],
+  "relations": []
+}

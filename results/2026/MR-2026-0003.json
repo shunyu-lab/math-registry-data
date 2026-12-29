@@ -1,0 +1,124 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0003",
+    "title": "[DEMO] 素数无穷性旧证明整理示例",
+    "abstract": "示例记录：演示“仅提交者声明”和“验证失败”两种状态，以及时间未知的事件如何呈现。内容为合成的演示素材。",
+    "statement": "theorem demo_infinite_primes : ∀ n : ℕ, ∃ p > n, Nat.Prime p — 示例陈述（欧几里得经典结论），仅作流程演示。",
+    "domain": "NUMBER_THEORY",
+    "keywords": [
+      "DEMO",
+      "素数"
+    ],
+    "ai_involvement": "AI_LED",
+    "ai_models": [
+      "DEMO-Model-7B"
+    ],
+    "status": "PUBLISHED",
+    "is_demo": true,
+    "created_at": "2026-11-22T13:44:35.055Z",
+    "updated_at": "2026-11-22T13:44:35.055Z",
+    "authors": [
+      {
+        "name": "DEMO 学生作者",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "demo-student",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "demo-student"
+      }
+    ],
+    "artifacts": []
+  },
+  "events": [
+    {
+      "id": "cmwrw21v3001as1w05ouph494",
+      "result_public_id": "MR-2026-0003",
+      "type": "DISCOVERY",
+      "occurred_at": null,
+      "date_precision": "UNKNOWN",
+      "date_note": null,
+      "source_url": null,
+      "description": "示例：发现时间无法证实，因此不填日期。",
+      "verification_id": null
+    },
+    {
+      "id": "cmwrw21v3001bs1w05o8s4u7t",
+      "result_public_id": "MR-2026-0003",
+      "type": "FIRST_PUBLIC_DISCLOSURE",
+      "occurred_at": null,
+      "date_precision": "UNKNOWN",
+      "date_note": null,
+      "source_url": null,
+      "description": "示例：首次公开时间未知。",
+      "verification_id": null
+    },
+    {
+      "id": "cmwrw21v3001cs1w07v0mr87a",
+      "result_public_id": "MR-2026-0003",
+      "type": "VERIFICATION",
+      "occurred_at": "2026-02-01T00:00:00.000Z",
+      "date_precision": "EXACT_DAY",
+      "date_note": null,
+      "source_url": null,
+      "description": "示例：验证失败（DEMO）。",
+      "verification_id": null
+    }
+  ],
+  "verifications": [
+    {
+      "id": "cmwrw21v30017s1w02szcafu3",
+      "result_public_id": "MR-2026-0003",
+      "status": "SUBMITTED",
+      "source": "SUBMITTER_CLAIM",
+      "commit_sha": "0000000000000000000000000000000000000001",
+      "lean_file_path": "Demo/Primes.lean",
+      "lean_declaration": "demo_infinite_primes",
+      "lean_version": "v4.11.0",
+      "mathlib_version": "v4.11.0",
+      "build_result": null,
+      "axiom_audit": null,
+      "environment": null,
+      "log_url": null,
+      "report_url": null,
+      "note": "示例：提交者发起的验证请求（尚未验证）。",
+      "verified_at": null,
+      "revoked_at": null,
+      "revoke_reason": null,
+      "supersedes_id": null,
+      "is_demo": true
+    },
+    {
+      "id": "cmwrw21v30018s1w09xvgab9m",
+      "result_public_id": "MR-2026-0003",
+      "status": "FAILED",
+      "source": "CI_WORKER",
+      "commit_sha": "0000000000000000000000000000000000000001",
+      "lean_file_path": "Demo/Primes.lean",
+      "lean_declaration": "demo_infinite_primes",
+      "lean_version": "v4.11.0",
+      "mathlib_version": "v4.11.0",
+      "build_result": {
+        "exitCode": 1,
+        "diagnostics": [
+          "DEMO: synthetic failure record, no real build executed"
+        ]
+      },
+      "axiom_audit": null,
+      "environment": null,
+      "log_url": null,
+      "report_url": null,
+      "note": "示例：演示构建失败的记录如何保留在历史中（DEMO）。",
+      "verified_at": "2026-02-01T00:00:00.000Z",
+      "revoked_at": null,
+      "revoke_reason": null,
+      "supersedes_id": null,
+      "is_demo": true
+    }
+  ],
+  "relations": []
+}

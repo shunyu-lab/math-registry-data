@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0019",
+    "title": "[编年] Logic Theorist",
+    "abstract": "Allen Newell、Herbert Simon 与 Cliff Shaw 的 Logic Theorist 在 1955 年 12 月完成手模拟，1956 年 8 月在 JOHNNIAC 上产生机器证明。它从《数学原理》命题逻辑里 Newell–Shaw–Simon 选出的 52 条定理中证明了 38 条，搜索方式是从目标往回链接，并使用子问题。",
+    "statement": "这是“模仿数学家怎么找证明”这条路线的起点，也是常被称作第一批人工智能程序的系统。（编年资料登记，非本平台复验）",
+    "domain": "LOGIC_FOUNDATIONS",
+    "keywords": [
+      "AI 数学史",
+      "编年",
+      "证据等级 B"
+    ],
+    "ai_involvement": "AI_LED",
+    "ai_models": [],
+    "status": "PUBLISHED",
+    "is_demo": false,
+    "created_at": "2026-11-22T17:19:03.334Z",
+    "updated_at": "2026-11-22T17:19:03.364Z",
+    "authors": [
+      {
+        "name": "原始论文/公告署名作者（见来源材料）",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "registry-editor",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "registry-editor"
+      }
+    ],
+    "artifacts": []
+  },
+  "events": [
+    {
+      "id": "cmws3pv3a000ms1s4lfrtkzrl",
+      "result_public_id": "MR-2026-0019",
+      "type": "FIRST_PUBLIC_DISCLOSURE",
+      "occurred_at": "1955-01-01T00:00:00.000Z",
+      "date_precision": "YEAR",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    }
+  ],
+  "verifications": [],
+  "relations": []
+}

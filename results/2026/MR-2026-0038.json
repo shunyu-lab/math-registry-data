@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0038",
+    "title": "[编年] 布尔毕达哥拉斯三元组",
+    "abstract": "Marijn Heule、Oliver Kullmann 与 Victor Marek 证明：正整数可以红蓝着色到 7,824，使其中没有单色的勾股数组；到 7,825 就不可能。否定部分给出了大约 200 TB 的证明，并压缩成一份可用经过验证的检查器复核的证书。检查器本身有 Isabelle、Coq 和 ACL2 中的形式化版本。",
+    "statement": "组合搜索开始稳定地产出新定理，并且把“搜完了”变成一份可传递的证明，而不是一次程序运行的回忆。（编年资料登记，非本平台复验）",
+    "domain": "COMBINATORICS",
+    "keywords": [
+      "AI 数学史",
+      "编年",
+      "证据等级 A"
+    ],
+    "ai_involvement": "AI_LED",
+    "ai_models": [],
+    "status": "PUBLISHED",
+    "is_demo": false,
+    "created_at": "2026-11-22T17:19:04.905Z",
+    "updated_at": "2026-11-22T17:19:04.972Z",
+    "authors": [
+      {
+        "name": "原始论文/公告署名作者（见来源材料）",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "registry-editor",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "registry-editor"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": "cmws3pwbs007rs1s4fl128ptz",
+        "kind": "ARXIV",
+        "label": "公开来源 1：arXiv:1605.00723",
+        "url": "https://arxiv.org/abs/1605.00723",
+        "commit_sha": null,
+        "lean_file_path": null,
+        "lean_declaration": null,
+        "lean_version": null,
+        "mathlib_version": null,
+        "note": null
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "cmws3pwax007ps1s481zeh6tc",
+      "result_public_id": "MR-2026-0038",
+      "type": "FIRST_PUBLIC_DISCLOSURE",
+      "occurred_at": "2016-05-01T00:00:00.000Z",
+      "date_precision": "MONTH",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    }
+  ],
+  "verifications": [],
+  "relations": []
+}

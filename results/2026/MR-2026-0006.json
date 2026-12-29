@@ -1,0 +1,100 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0006",
+    "title": "[外部] AlphaTensor：强化学习发现更快的矩阵乘法算法",
+    "abstract": "2022 年 10 月发表于 Nature。DeepMind 把矩阵乘法算法搜索写成单人游戏 TensorGame，用 AlphaZero 式强化学习在有限张量分解空间中搜索，并用“可证明正确”的分解作为奖励。除在有限域 F2 上给出 4×4 矩阵 47 次乘法的算法（递归两级 Strassen 需 49 次）之外，还给出 5×5 的 96 次算例与若干非方阵改进，并为 GPU / TPU 生成硬件定制的算法，实测快于常用实现。",
+    "statement": "在 F2 上存在一个用 47 次标量乘法完成两个 4×4 矩阵相乘的算法；此前递归两级 Strassen 需要 49 次。（论文报告结果，非本平台复验）",
+    "domain": "DISCRETE_MATH_CS",
+    "keywords": [
+      "矩阵乘法",
+      "张量分解",
+      "强化学习",
+      "算法发现"
+    ],
+    "ai_involvement": "AI_LED",
+    "ai_models": [
+      "AlphaTensor"
+    ],
+    "status": "PUBLISHED",
+    "is_demo": false,
+    "created_at": "2026-11-22T15:55:13.515Z",
+    "updated_at": "2026-11-22T15:55:13.602Z",
+    "authors": [
+      {
+        "name": "Google DeepMind AlphaTensor 团队",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "registry-editor",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "registry-editor"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": "cmws0q235000cs1bcuxhn5bzj",
+        "kind": "OTHER",
+        "label": "DeepMind 官方公告",
+        "url": "https://deepmind.google/discover/blog/discovering-faster-matrix-multiplication-algorithms-with-reinforcement-learning/",
+        "commit_sha": null,
+        "lean_file_path": null,
+        "lean_declaration": null,
+        "lean_version": null,
+        "mathlib_version": null,
+        "note": null
+      },
+      {
+        "id": "cmws0q2240007s1bctu42ddtd",
+        "kind": "PAPER",
+        "label": "论文链接",
+        "url": "https://www.nature.com/articles/s41586-022-05172-4",
+        "commit_sha": null,
+        "lean_file_path": null,
+        "lean_declaration": null,
+        "lean_version": null,
+        "mathlib_version": null,
+        "note": null
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "cmws0q2240009s1bccvqxfzoq",
+      "result_public_id": "MR-2026-0006",
+      "type": "FIRST_PUBLIC_DISCLOSURE",
+      "occurred_at": "2022-10-05T00:00:00.000Z",
+      "date_precision": "EXACT_DAY",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    },
+    {
+      "id": "cmws0q224000as1bcy7geun1m",
+      "result_public_id": "MR-2026-0006",
+      "type": "PUBLICATION",
+      "occurred_at": "2022-10-05T00:00:00.000Z",
+      "date_precision": "EXACT_DAY",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    }
+  ],
+  "verifications": [],
+  "relations": [
+    {
+      "id": "cmws0q2ny002zs1bcphdlcagp",
+      "source_public_id": "MR-2026-0006",
+      "target_public_id": "MR-2026-0010",
+      "type": "RELATED",
+      "note": "由平台编辑部依据公开材料判定为相关/依赖。",
+      "source_url": "https://www.nature.com/",
+      "status": "ACCEPTED"
+    }
+  ]
+}

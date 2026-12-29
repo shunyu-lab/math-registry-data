@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0039",
+    "title": "[编年] Schur 数 S(5) = 160",
+    "abstract": "Heule 证明五色 Schur 数等于 160：\\{1, …, 160\\} 存在一种五着色，没有单色的 a、b、a+b；161 则没有。",
+    "statement": "Heule 证明五色 Schur 数等于 160：\\{1, …, 160\\} 存在一种五着色，没有单色的 a、b、a+b；161 则没有。（编年资料登记，非本平台复验）",
+    "domain": "COMBINATORICS",
+    "keywords": [
+      "AI 数学史",
+      "编年",
+      "证据等级 A"
+    ],
+    "ai_involvement": "AI_LED",
+    "ai_models": [],
+    "status": "PUBLISHED",
+    "is_demo": false,
+    "created_at": "2026-11-22T17:19:05.009Z",
+    "updated_at": "2026-11-22T17:19:05.039Z",
+    "authors": [
+      {
+        "name": "原始论文/公告署名作者（见来源材料）",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "registry-editor",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "registry-editor"
+      }
+    ],
+    "artifacts": []
+  },
+  "events": [
+    {
+      "id": "cmws3pwds0084s1s4xwqcg72y",
+      "result_public_id": "MR-2026-0039",
+      "type": "FIRST_PUBLIC_DISCLOSURE",
+      "occurred_at": "2018-01-01T00:00:00.000Z",
+      "date_precision": "YEAR",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    }
+  ],
+  "verifications": [],
+  "relations": []
+}

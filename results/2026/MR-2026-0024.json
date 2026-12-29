@@ -1,0 +1,51 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0024",
+    "title": "[编年] Boyer–Moore",
+    "abstract": "Robert Boyer 与 J Strother Moore 从 1970 年代初开始建造面向归纳证明的证明器。1979 年专著 *A Computational Logic* 给出完整阐述。后来的 Nqthm、ACL2 是这条线上的后继，广泛用于硬件与程序验证，也用于代数结构的机器探索。",
+    "statement": "把数学归纳变成证明器的一等公民，并坚持证明过程可执行、可检查。（编年资料登记，非本平台复验）",
+    "domain": "LOGIC_FOUNDATIONS",
+    "keywords": [
+      "AI 数学史",
+      "编年",
+      "证据等级 A"
+    ],
+    "ai_involvement": "AI_ASSISTED",
+    "ai_models": [],
+    "status": "PUBLISHED",
+    "is_demo": false,
+    "created_at": "2026-11-22T17:19:03.727Z",
+    "updated_at": "2026-11-22T17:19:03.762Z",
+    "authors": [
+      {
+        "name": "原始论文/公告署名作者（见来源材料）",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "registry-editor",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "registry-editor"
+      }
+    ],
+    "artifacts": []
+  },
+  "events": [
+    {
+      "id": "cmws3pve7002fs1s4hv8t8dsm",
+      "result_public_id": "MR-2026-0024",
+      "type": "FIRST_PUBLIC_DISCLOSURE",
+      "occurred_at": "1971-01-01T00:00:00.000Z",
+      "date_precision": "YEAR",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    }
+  ],
+  "verifications": [],
+  "relations": []
+}

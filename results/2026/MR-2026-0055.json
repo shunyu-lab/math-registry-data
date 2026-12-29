@@ -1,0 +1,66 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0055",
+    "title": "[编年] NuminaMath 获得首届 AIMO 进展奖",
+    "abstract": "Project Numina 以开放的、会调用代码工具的模型获得第一届 Artificial Intelligence Mathematical Olympiad Progress Prize。形式化数据后来集中在 NuminaMath-LEAN 等数据集中。",
+    "statement": "竞赛组织方开始用私有测试集给开放模型发奖，数学推理的开源进展有了一个外部记分牌。（编年资料登记，非本平台复验）",
+    "domain": "LOGIC_FOUNDATIONS",
+    "keywords": [
+      "AI 数学史",
+      "编年",
+      "证据等级 B"
+    ],
+    "ai_involvement": "AI_LED",
+    "ai_models": [
+      "NuminaMath"
+    ],
+    "status": "PUBLISHED",
+    "is_demo": false,
+    "created_at": "2026-11-22T17:19:06.673Z",
+    "updated_at": "2026-11-22T17:19:06.748Z",
+    "authors": [
+      {
+        "name": "原始论文/公告署名作者（见来源材料）",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "registry-editor",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "registry-editor"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": "cmws3pxp200ess1s4zgj64wto",
+        "kind": "OTHER",
+        "label": "公开来源 1：NuminaMath-LEAN 数据卡",
+        "url": "https://huggingface.co/datasets/project-numina/NuminaMath-LEAN",
+        "commit_sha": null,
+        "lean_file_path": null,
+        "lean_declaration": null,
+        "lean_version": null,
+        "mathlib_version": null,
+        "note": null
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "cmws3pxo100eqs1s4af4wh2mu",
+      "result_public_id": "MR-2026-0055",
+      "type": "FIRST_PUBLIC_DISCLOSURE",
+      "occurred_at": "2024-07-01T00:00:00.000Z",
+      "date_precision": "MONTH",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    }
+  ],
+  "verifications": [],
+  "relations": []
+}

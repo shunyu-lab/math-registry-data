@@ -1,0 +1,76 @@
+{
+  "schema_version": 1,
+  "result": {
+    "public_id": "MR-2026-0068",
+    "title": "[编年] 单位距离猜想的反例",
+    "abstract": "Erdős 在 1946 年问：平面上 \\(n\\) 个点最多能有多少对距离恰好为 1。他猜想这个最大值是 \\(n^{1+o(1)}\\)。平方格给出的构造只比线性高出一个趋于 0 的指数项。上界 \\(O(n^{4/3})\\) 来自 Spencer、Szemerédi 与 Trotter 1984 年的工作。\n\nOpenAI 在 2026 年 5 月 20 日宣布：一个未公开的通用推理模型给出了反例思路，构造出一列点集，单位距离数至少是点数的 \\(n^{1+\\varepsilon}\\)。Noga Alon、Thomas F. Bloom、W. T. Gowers、Daniel Litt、Will Sawin、Arul Shankar、Jacob Tsimerman、Victor Wang 与 Melanie Matchett Wood 随后写出 *Remarks on the disproof of the unit distance conjecture*（arXiv:2605.20695）。短文是人类消化、简化和略加推广之后的版本，并写明原始数学文本由该内部模型一次生成，再经人与 Codex 的交互整理。论证使用代数数论中的工具。OpenAI 的公告还写道，Sawin 的后续改进可以把指数明确到 0.014；这个常数属于后续改进，不属于原始生成文本里已经写明的 \\(\\varepsilon\\)。",
+    "statement": "截至本文，这是最清楚的一次“模型提出想法，一组任职数学家写成可阅读的证明”的研究级离散几何结果。上界 \\(O(n^{4/3})\\) 没有被这项工作改动。猜想被否定的是 \\(n^{1+o(1)}\\) 这一侧。（编年资料登记，非本平台复验）",
+    "domain": "COMBINATORICS",
+    "keywords": [
+      "AI 数学史",
+      "编年",
+      "证据等级 B"
+    ],
+    "ai_involvement": "AI_LED",
+    "ai_models": [],
+    "status": "PUBLISHED",
+    "is_demo": false,
+    "created_at": "2026-11-22T17:19:08.108Z",
+    "updated_at": "2026-11-22T17:19:08.207Z",
+    "authors": [
+      {
+        "name": "原始论文/公告署名作者（见来源材料）",
+        "role": "AUTHOR",
+        "position": 0,
+        "login": null
+      },
+      {
+        "name": "registry-editor",
+        "role": "SUBMITTER",
+        "position": 1,
+        "login": "registry-editor"
+      }
+    ],
+    "artifacts": [
+      {
+        "id": "cmws3pyto00k9s1s4hldiluoy",
+        "kind": "ARXIV",
+        "label": "公开来源 2：arXiv:2605.20695",
+        "url": "https://arxiv.org/abs/2605.20695",
+        "commit_sha": null,
+        "lean_file_path": null,
+        "lean_declaration": null,
+        "lean_version": null,
+        "mathlib_version": null,
+        "note": null
+      },
+      {
+        "id": "cmws3pyso00k7s1s4n7bz7la1",
+        "kind": "OTHER",
+        "label": "公开来源 1：OpenAI 公告",
+        "url": "https://openai.com/index/model-disproves-discrete-geometry-conjecture/",
+        "commit_sha": null,
+        "lean_file_path": null,
+        "lean_declaration": null,
+        "lean_version": null,
+        "mathlib_version": null,
+        "note": null
+      }
+    ]
+  },
+  "events": [
+    {
+      "id": "cmws3pyrw00k5s1s4lwtwq5rl",
+      "result_public_id": "MR-2026-0068",
+      "type": "FIRST_PUBLIC_DISCLOSURE",
+      "occurred_at": "2026-05-20T00:00:00.000Z",
+      "date_precision": "EXACT_DAY",
+      "date_note": null,
+      "source_url": null,
+      "description": null,
+      "verification_id": null
+    }
+  ],
+  "verifications": [],
+  "relations": []
+}
